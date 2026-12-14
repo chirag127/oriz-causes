@@ -1,0 +1,21 @@
+{
+  "$schema": "https://oriz.in/oriz.schema.json",
+  "name": "Causes",
+  "path": "/causes/",
+  "category": "causes",
+  "description": "Causes category for ORIZ. This repo is a placeholder for the category site. It is part of the ORIZ move plan and has no content yet.",
+  "status": "live",
+  "icon": "folder",
+  "items": [
+    {
+      "name": ".gitkeep",
+      "path": "/causes/.gitkeep/",
+      "status": "planned"
+    },
+    {
+      "name": "support",
+      "path": "/causes/support/",
+      "status": "live"
+    }
+  ]
+}
