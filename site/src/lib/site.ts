@@ -1,6 +1,6 @@
 export const SITE = {
   name: 'Causes',
-  origin: 'https://causes.oriz.in',
+  origin: 'https://oriz.in/causes',
   description: 'Causes category for ORIZ. Coming soon.',
 }
 

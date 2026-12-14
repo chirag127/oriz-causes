@@ -4,7 +4,7 @@ import tailwindcss from '@tailwindcss/vite'
 import { defineConfig } from 'astro/config'
 
 export default defineConfig({
-  site: 'https://causes.oriz.in',
+  site: 'https://oriz.in',
   output: 'static',
   trailingSlash: 'always',
   build: { format: 'directory' },
