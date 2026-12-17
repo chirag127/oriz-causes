@@ -1,6 +1,6 @@
 @import '@chirag127/oriz-design/globals.css';
-@source '../../../../oriz-kit/packages/oriz-shell/src';
-@source '../../../../oriz-kit/packages/oriz-shell/dist';
+@source '../../../../oriz-misc/subs/oriz-kit/packages/oriz-shell/src';
+@source '../../../../oriz-misc/subs/oriz-kit/packages/oriz-shell/dist';
 
 html { font-size: 18px; }
 body { font-family: var(--font-sans); line-height: 1.6; }
