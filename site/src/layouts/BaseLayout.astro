@@ -1,18 +1,34 @@
 ---
 import '~/styles/global.css'
-import Base from '@chirag127/oriz-shell/BaseLayout.astro'
-import Footer from '@chirag127/oriz-shell/Footer.astro'
-import Header from '@chirag127/oriz-shell/Header.astro'
-import { NAV, SITE } from '~/lib/site'
+import PageFrame from '@chirag127/oriz-shell/PageFrame.astro'
+import { MORE, NAV, SIDEBAR, SITE } from '~/lib/site'
 
 interface Props {
   title?: string
   description?: string
+  noindex?: boolean
 }
-const { title = `${SITE.name} | oriz.in`, description = SITE.description } = Astro.props
+const { title = `${SITE.section} | Oriz`, description = SITE.description, noindex = false } = Astro.props
 ---
-<Base title={title} description={description} siteName="Oriz Causes" siteUrl={SITE.origin}>
-  <Header slot="header" name="Oriz Causes" homeHref="/" section="Causes" nav={NAV} allLabel="Causes home" />
+<PageFrame
+  title={title}
+  description={description}
+  siteName={SITE.name}
+  siteUrl={SITE.origin}
+  noindex={noindex}
+  header={{ name: SITE.name, homeHref: SITE.home, section: SITE.section, nav: NAV, tools: MORE, allLabel: 'Causes home' }}
+  sidebar={SIDEBAR}
+  footer={{
+    name: SITE.name,
+    blurb: SITE.description,
+    sectionTitle: SITE.section,
+    links: NAV,
+    toolsTitle: 'Oriz',
+    tools: MORE,
+    more: [{ label: 'Source code', href: SITE.repo }],
+    sourceHref: SITE.repo,
+    credit: 'Built by Chirag Singhal.',
+  }}
+>
   <slot />
-  <Footer slot="footer" name="Oriz Causes" blurb={SITE.description} sectionTitle="Causes" links={NAV} more={[{ label: 'GitHub', href: 'https://github.com/chirag127/oriz-causes' }]} credit="Built by Chirag Singhal." />
-</Base>
+</PageFrame>
