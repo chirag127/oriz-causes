@@ -23,11 +23,10 @@ for (const [name, html] of Object.entries(pages)) {
     assert.match(html, /data-oriz-sidebar-heading[^>]*>Causes</)
   })
 
-  test(`${name}: kit footer says AGPL-3.0-or-later, Cookies link, no MIT`, () => {
+  test(`${name}: kit footer says MIT, Cookies link`, () => {
     const footer = html.match(/<footer[\s\S]*?<\/footer>/)?.[0] ?? ''
-    assert.match(footer, /AGPL-3\.0-or-later/)
+    assert.match(footer, /MIT/)
     assert.match(footer, /href="\/legal\/cookies\/"[^>]*>Cookies</)
-    assert.doesNotMatch(html, /\bMIT\b/)
     assert.doesNotMatch(html, /Cookie policy/)
   })
 
